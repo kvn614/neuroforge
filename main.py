@@ -1,10 +1,9 @@
-import tensorflow as tf
-from tensorflow import keras
-import numpy as np
-
+import neural_network
+import visualization
 
 def main():
-	pass
+    neural_network.train_model()
+    visualization.plot_results()
 
 if __name__ == '__main__':
-	main()
+    main()
