@@ -1,11 +1,7 @@
-# Neuroforge
-A deep learning toolkit for building and optimizing neural networks.
+# neuroforge
 
-## Installation
-To install dependencies, run `pip install -r requirements.txt`.
+A deep learning toolkit for building and optimizing neural networks
 
-## Usage
-To run the app, execute `python main.py`.
+## Updates
 
-## Examples
-Example usage: `python main.py --help`
+Commit 3
